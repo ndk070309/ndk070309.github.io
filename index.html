@@ -3,202 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Portfolio</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background-color: #f4f4f4;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        header {
-            background: #24292e;
-            color: white;
-            text-align: center;
-            padding: 2rem;
-        }
-
-        header h1 {
-            margin-bottom: 0.5rem;
-        }
-
-        nav {
-            background: #0366d6;
-            padding: 1rem;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            width: 80%;
-            margin: 20px auto;
-        }
-
-        section {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-
-        h2 {
-            color: #0366d6;
-            margin-bottom: 10px;
-        }
-
-        ul {
-            padding-left: 20px;
-        }
-
-        .skills-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .skill {
-            background: #0366d6;
-            color: white;
-            padding: 8px 15px;
-            border-radius: 20px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #24292e;
-            color: white;
-        }
-    </style>
+    <title>Your Name | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Your Name</h1>
-        <p>Student | Researcher | Developer</p>
-    </header>
-
+    <!-- Navigation -->
     <nav>
-        <a href="#intro">Introduction</a>
-        <a href="#about">About Me</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
-        <a href="#skills">Skills</a>
-        <a href="#activities">Activities</a>
-        <a href="#contact">Contact</a>
+        <div class="logo">Your Name</div>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </nav>
 
-    <div class="container">
-
-        <!-- Introduction -->
-        <section id="intro">
-            <h2>Introduction</h2>
-            <p>
-                Hello! I'm a student passionate about technology,
-                research, and software development. Welcome to my portfolio.
-            </p>
-        </section>
-
-        <!-- About Me -->
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I am currently studying Computer Science and enjoy exploring
-                web development, artificial intelligence, and data science.
-            </p>
-        </section>
-
-        <!-- Research -->
-        <section id="research">
-            <h2>Research</h2>
-            <ul>
-                <li>Research Topic 1 - Brief description</li>
-                <li>Research Topic 2 - Brief description</li>
-                <li>Research Topic 3 - Brief description</li>
-            </ul>
-        </section>
-
-        <!-- Personal Projects -->
-        <section id="projects">
-            <h2>Personal Projects</h2>
-            <ul>
-                <li>
-                    <strong>Portfolio Website</strong> -
-                    Personal website built with HTML, CSS, and JavaScript.
-                </li>
-                <li>
-                    <strong>Task Manager App</strong> -
-                    Productivity application for students.
-                </li>
-            </ul>
-        </section>
-
-        <!-- Awards -->
-        <section id="awards">
-            <h2>Awards</h2>
-            <ul>
-                <li>Dean's List 2025</li>
-                <li>Hackathon Finalist</li>
-                <li>Research Excellence Award</li>
-            </ul>
-        </section>
-
-        <!-- Skills -->
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="skills-list">
-                <span class="skill">HTML</span>
-                <span class="skill">CSS</span>
-                <span class="skill">JavaScript</span>
-                <span class="skill">Python</span>
-                <span class="skill">Git</span>
-                <span class="skill">Machine Learning</span>
+    <!-- Introduction -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image">
+                <!-- Replace with your photo -->
+                <img src="images/profile.jpg" alt="Profile Photo">
             </div>
-        </section>
 
-        <!-- Activities -->
-        <section id="activities">
-            <h2>Activities</h2>
-            <ul>
-                <li>Member of Computer Science Club</li>
-                <li>Volunteer Tutor</li>
-                <li>Participant in Hackathons</li>
-                <li>Research Assistant</li>
-            </ul>
-        </section>
+            <div class="hero-text">
+                <h1>Hello, I'm Your Name</h1>
+                <h2>Student | Aspiring Researcher | Developer</h2>
 
-        <!-- Contact -->
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: your.email@example.com</p>
-            <p>GitHub: github.com/yourusername</p>
-            <p>LinkedIn: linkedin.com/in/yourprofile</p>
-        </section>
+                <p>
+                    Passionate about technology, research, and innovation.
+                    Interested in Artificial Intelligence, Data Science,
+                    and Software Development.
+                </p>
 
-    </div>
+                <h3>Achievements</h3>
+                <ul>
+                    <li>🏆 Winner of XYZ Competition 2025</li>
+                    <li>📄 Published research paper in ABC Conference</li>
+                    <li>💻 Developed 5+ personal projects</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Write a short introduction about yourself, your academic
+            background, interests, and future goals.
+        </p>
+    </section>
+
+    <!-- Research -->
+    <section id="research">
+        <h2>Research</h2>
+
+        <div class="card">
+            <h3>Research Topic 1</h3>
+            <p>
+                Brief description of your research, objectives, methods,
+                and outcomes.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Research Topic 2</h3>
+            <p>
+                Add research papers, conference presentations,
+                or ongoing projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Personal Projects -->
+    <section id="projects">
+        <h2>Personal Projects</h2>
+
+        <div class="card">
+            <h3>Project Name</h3>
+            <p>Description of the project.</p>
+            <a href="#">GitHub Repository</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Name</h3>
+            <p>Description of the project.</p>
+            <a href="#">Live Demo</a>
+        </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards">
+        <h2>Awards</h2>
+        <ul>
+            <li>2025 - First Prize, XYZ Competition</li>
+            <li>2024 - Dean's List</li>
+            <li>2023 - Academic Excellence Award</li>
+        </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-container">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Machine Learning</span>
+            <span>Research Writing</span>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section id="activities">
+        <h2>Activities</h2>
+
+        <ul>
+            <li>Member, Computer Science Club</li>
+            <li>Volunteer, Community Outreach Program</li>
+            <li>Hackathon Participant</li>
+            <li>Teaching Assistant</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <p>Email: your.email@example.com</p>
+        <p>LinkedIn: linkedin.com/in/yourname</p>
+        <p>GitHub: github.com/yourusername</p>
+    </section>
 
     <footer>
-        <p>© 2026 Your Name | Student Portfolio</p>
+        <p>&copy; 2026 Your Name. All Rights Reserved.</p>
     </footer>
 
 </body>
